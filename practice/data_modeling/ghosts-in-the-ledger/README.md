@@ -2,7 +2,7 @@
 
 *Invoices go out, partial payments trickle in, and some customers are 3 months overdue.*
 
-[Data Modeling · Easy · on DataDriven](https://datadriven.io/problems/ghosts_in_the_ledger)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/ghosts_in_the_ledger)
 
 ## How it went
 
