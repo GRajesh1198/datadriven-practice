@@ -2,7 +2,7 @@
 
 *Every repo has a scrappy stretch before its first green build. See who was shipping then, and how big their changes were.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/first_light)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/first_light)
 
 ## How it went
 
