@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Campaign Conversion Window](./practice/spark/campaign-conversion-window) | Spark | Hard | 2026-10-25 |
 | [Minimum Parallel Workers](./practice/spark/minimum-parallel-workers) | Spark | Hard | 2026-10-24 |
 | [Quarters Apart](./practice/spark/quarters-apart) | Spark | Hard | 2026-10-24 |
-| [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Medium | 2026-10-24 |
+| [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-10-24 |
 | [Campaign Click Rate](./practice/spark/campaign-click-rate) | Spark | Hard | 2026-10-24 |
 | [The A/B Verdict](./practice/spark/the-a-b-verdict) | Spark | Medium | 2026-10-24 |
 | [Above the Fold](./practice/spark/above-the-fold) | Spark | Medium | 2026-10-24 |
