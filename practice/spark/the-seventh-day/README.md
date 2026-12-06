@@ -2,7 +2,7 @@
 
 *Day one was promising. Day seven tells the truth.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_seventh_day)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_seventh_day)
 
 ## How it went
 
