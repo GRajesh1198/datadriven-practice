@@ -49,7 +49,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Hard | 2026-10-17 |
 | [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-10-16 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-10-16 |
-| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Hard | 2026-10-16 |
+| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-10-16 |
 | [Overlapping User Sessions](./practice/sql/overlapping-user-sessions) | SQL | Hard | 2026-10-15 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-10-15 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-10-15 |
