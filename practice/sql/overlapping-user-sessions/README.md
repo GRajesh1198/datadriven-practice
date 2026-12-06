@@ -2,7 +2,7 @@
 
 *Two sessions, one user, same clock. Something overlaps.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/overlapping_user_sessions)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/overlapping_user_sessions)
 
 ## How it went
 
