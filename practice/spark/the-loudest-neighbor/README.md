@@ -2,7 +2,7 @@
 
 *In every namespace, one pod does most of the eating.*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_loudest_neighbor)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/the_loudest_neighbor)
 
 ## How it went
 
