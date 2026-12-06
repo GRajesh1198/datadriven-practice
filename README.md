@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-10-21 |
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Easy | 2026-10-20 |
 | [Average Session Duration by Device](./practice/sql/average-session-duration-by-device) | SQL | Easy | 2026-10-20 |
-| [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Medium | 2026-10-20 |
+| [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Hard | 2026-10-20 |
 | [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-10-20 |
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-10-18 |
 | [Top 2 Busiest API Slots](./practice/spark/top-2-busiest-api-slots) | Spark | Hard | 2026-10-18 |
