@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Then and Now](./practice/spark/then-and-now) | Spark | Hard | 2026-10-24 |
 | [Balance of Arms](./practice/spark/balance-of-arms) | Spark | Hard | 2026-10-23 |
 | [Long Messages](./practice/spark/long-messages) | Spark | Medium | 2026-10-23 |
-| [Parallel Traces](./practice/spark/parallel-traces) | Spark | Medium | 2026-10-23 |
+| [Parallel Traces](./practice/spark/parallel-traces) | Spark | Hard | 2026-10-23 |
 | [Weekly Build Status Report](./practice/spark/weekly-build-status-report) | Spark | Hard | 2026-10-22 |
 | [The Perennials](./practice/spark/the-perennials) | Spark | Medium | 2026-10-22 |
 | [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-10-22 |

@@ -2,7 +2,7 @@
 
 *Same experiment. Different variants. Who overlaps?*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/parallel_traces)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/parallel_traces)
 
 ## How it went
 
