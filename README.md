@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [The Seventh Day](./practice/spark/the-seventh-day) | Spark | Medium | 2026-10-31 |
 | [First Light](./practice/spark/first-light) | Spark | Medium | 2026-10-30 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-26 |
-| [Users With Admin Tokens](./practice/spark/users-with-admin-tokens) | Spark | Medium | 2026-10-25 |
+| [Users With Admin Tokens](./practice/spark/users-with-admin-tokens) | Spark | Easy | 2026-10-25 |
 | [Campaign Conversion Window](./practice/spark/campaign-conversion-window) | Spark | Hard | 2026-10-25 |
 | [Minimum Parallel Workers](./practice/spark/minimum-parallel-workers) | Spark | Hard | 2026-10-24 |
 | [Quarters Apart](./practice/spark/quarters-apart) | Spark | Hard | 2026-10-24 |
