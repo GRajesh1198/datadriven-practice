@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [The Seventh Day](./practice/spark/the-seventh-day) | Spark | Hard | 2026-10-31 |
 | [First Light](./practice/spark/first-light) | Spark | Hard | 2026-10-30 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-26 |
-| [Users With Admin Tokens](./practice/spark/users-with-admin-tokens) | Spark | Easy | 2026-10-25 |
+| [Keys to the Kingdom](./practice/spark/keys-to-the-kingdom) | Spark | Easy | 2026-10-25 |
 | [Seven Days Later](./practice/spark/seven-days-later) | Spark | Hard | 2026-10-25 |
 | [Skeleton Crew](./practice/spark/skeleton-crew) | Spark | Hard | 2026-10-24 |
 | [Quarters Apart](./practice/spark/quarters-apart) | Spark | Hard | 2026-10-24 |
