@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [The Perennials](./practice/spark/the-perennials) | Spark | Medium | 2026-10-22 |
 | [Gone for the Summer](./practice/sql/gone-for-the-summer) | SQL | Medium | 2026-10-22 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-10-21 |
-| [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-10-20 |
+| [Never the Same Again](./practice/sql/never-the-same-again) | SQL | Medium | 2026-10-20 |
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-10-20 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-10-20 |
 | [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-10-20 |
