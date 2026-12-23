@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-10-17 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-17 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-10-17 |
-| [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-10-16 |
+| [A Year to Forget](./practice/sql/a-year-to-forget) | SQL | Hard | 2026-10-16 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-10-16 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-10-16 |
 | [Overlapping User Sessions](./practice/sql/overlapping-user-sessions) | SQL | Hard | 2026-10-15 |
