@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Balance of Arms](./practice/spark/balance-of-arms) | Spark | Hard | 2026-10-23 |
 | [Saying Too Much](./practice/spark/saying-too-much) | Spark | Hard | 2026-10-23 |
 | [Parallel Traces](./practice/spark/parallel-traces) | Spark | Hard | 2026-10-23 |
-| [Weekly Build Status Report](./practice/spark/weekly-build-status-report) | Spark | Hard | 2026-10-22 |
+| [A Week of Endings](./practice/spark/a-week-of-endings) | Spark | Hard | 2026-10-22 |
 | [The Perennials](./practice/spark/the-perennials) | Spark | Medium | 2026-10-22 |
 | [Inactive Users in Date Range](./practice/sql/inactive-users-in-date-range) | SQL | Medium | 2026-10-22 |
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-10-21 |
