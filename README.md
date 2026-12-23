@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Cost Share Within Category](./practice/sql/cost-share-within-category) | SQL | Medium | 2026-10-10 |
 | [Ghosts in the Ledger](./practice/data_modeling/ghosts-in-the-ledger) | Data Modeling | Hard | 2026-07-06 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-06-13 |
-| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-06-13 |
+| [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-06-13 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-06-13 |
 
 <!-- datadriven:index:end -->
