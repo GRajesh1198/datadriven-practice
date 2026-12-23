@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [First Migration Record](./practice/sql/first-migration-record) | SQL | Medium | 2026-10-20 |
 | [Hard to Put Down](./practice/sql/hard-to-put-down) | SQL | Easy | 2026-10-20 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-10-20 |
-| [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-10-20 |
+| [Nearly the Favorite](./practice/sql/nearly-the-favorite) | SQL | Medium | 2026-10-20 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-10-18 |
 | [The Breaking Hours](./practice/spark/the-breaking-hours) | Spark | Hard | 2026-10-18 |
 | [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-18 |
