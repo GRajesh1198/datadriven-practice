@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Average Session Duration by Device](./practice/sql/average-session-duration-by-device) | SQL | Easy | 2026-10-20 |
 | [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Hard | 2026-10-20 |
 | [Device Type Serving Most Users](./practice/sql/device-type-serving-most-users) | SQL | Medium | 2026-10-20 |
-| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-10-18 |
+| [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-10-18 |
 | [Top 2 Busiest API Slots](./practice/spark/top-2-busiest-api-slots) | Spark | Hard | 2026-10-18 |
 | [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-18 |
 | [Selling Where Nobody Lives](./practice/spark/selling-where-nobody-lives) | Spark | Medium | 2026-10-18 |
