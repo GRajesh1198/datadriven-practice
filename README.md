@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-10-15 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-10-15 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-10-14 |
-| [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-10-14 |
+| [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-10-14 |
 | [Cost Share Within Category](./practice/sql/cost-share-within-category) | SQL | Medium | 2026-10-10 |
 | [Ghosts in the Ledger](./practice/data_modeling/ghosts-in-the-ledger) | Data Modeling | Hard | 2026-07-06 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-06-13 |
