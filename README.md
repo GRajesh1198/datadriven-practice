@@ -44,7 +44,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [In Plain View](./practice/spark/in-plain-view) | Spark | Easy | 2026-10-18 |
 | [Selling Where Nobody Lives](./practice/spark/selling-where-nobody-lives) | Spark | Medium | 2026-10-18 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-18 |
-| [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-10-17 |
+| [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-10-17 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-17 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-10-17 |
 | [Services With Most Checks in 2025](./practice/sql/services-with-most-checks-in-year-1) | SQL | Hard | 2026-10-16 |
