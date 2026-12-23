@@ -1,8 +1,8 @@
-# Campaign Click Rate
+# The Right Crowd
 
-*Among engaged users, which campaigns landed.*
+*Our ads reached the wrong people*
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/campaign_click_rate)
+[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_right_crowd)
 
 ## How it went
 
