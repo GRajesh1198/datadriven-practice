@@ -55,7 +55,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-15 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-10-14 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-10-14 |
-| [Cost Share Within Category](./practice/sql/cost-share-within-category) | SQL | Medium | 2026-10-10 |
+| [Heavy Clouds](./practice/sql/heavy-clouds) | SQL | Medium | 2026-10-10 |
 | [Ghosts in the Ledger](./practice/data_modeling/ghosts-in-the-ledger) | Data Modeling | Hard | 2026-07-06 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-06-13 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-06-13 |
