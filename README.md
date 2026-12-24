@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [The Right Crowd](./practice/spark/the-right-crowd) | Spark | Hard | 2026-10-24 |
 | [The A/B Verdict](./practice/spark/the-a-b-verdict) | Spark | Medium | 2026-10-24 |
 | [Above the Fold](./practice/spark/above-the-fold) | Spark | Medium | 2026-10-24 |
-| [The Org Chart in Numbers](./practice/spark/the-org-chart-in-numbers) | Spark | Easy | 2026-10-24 |
+| [The Quiet Quarter](./practice/spark/the-quiet-quarter) | Spark | Easy | 2026-10-24 |
 | [Then and Now](./practice/spark/then-and-now) | Spark | Hard | 2026-10-24 |
 | [Balance of Arms](./practice/spark/balance-of-arms) | Spark | Hard | 2026-10-23 |
 | [Saying Too Much](./practice/spark/saying-too-much) | Spark | Hard | 2026-10-23 |
