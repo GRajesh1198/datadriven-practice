@@ -1,8 +1,8 @@
-# Overlapping User Sessions
+# The Other You
 
-*Two sessions, one user, same clock. Something overlaps.*
+*Both of you know the password*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/overlapping_user_sessions)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_other_you)
 
 ## How it went
 

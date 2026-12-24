@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [A Year to Forget](./practice/sql/a-year-to-forget) | SQL | Hard | 2026-10-16 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-10-16 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-10-16 |
-| [Overlapping User Sessions](./practice/sql/overlapping-user-sessions) | SQL | Hard | 2026-10-15 |
+| [The Other You](./practice/sql/the-other-you) | SQL | Hard | 2026-10-15 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-10-15 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-15 |
 | [Top Shelf](./practice/sql/top-shelf) | SQL | Hard | 2026-10-14 |
