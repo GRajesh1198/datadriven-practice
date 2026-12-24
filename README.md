@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/grajesh98), committed here
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-21 |
 | [Peak Company](./practice/sql/peak-company) | SQL | Hard | 2026-11-20 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-11-15 |
-| [Peak Concurrent Batch Jobs](./practice/spark/peak-concurrent-batch-jobs) | Spark | Medium | 2026-11-12 |
+| [Every Last Worker](./practice/spark/every-last-worker) | Spark | Medium | 2026-11-12 |
 | [Give It a Minute](./practice/sql/give-it-a-minute) | SQL | Hard | 2026-11-07 |
 | [The Ninety-Day Comeback](./practice/spark/the-ninety-day-comeback) | Spark | Medium | 2026-11-04 |
 | [The Loudest Neighbor](./practice/spark/the-loudest-neighbor) | Spark | Easy | 2026-11-02 |
