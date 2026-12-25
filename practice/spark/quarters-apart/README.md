@@ -1,6 +1,6 @@
 # Quarters Apart
 
-*Latency trending up or down? The quarters have the answer.*
+*Orders stopped but the stopwatch didn't*
 
 [Spark · Hard · on DataDriven](https://datadriven.io/problems/quarters_apart)
 
