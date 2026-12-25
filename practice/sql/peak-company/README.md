@@ -1,6 +1,6 @@
 # Peak Company
 
-*Every token lived among others. Find the moment the crowd was largest.*
+*That token has seen bigger crowds*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/peak_company)
 
