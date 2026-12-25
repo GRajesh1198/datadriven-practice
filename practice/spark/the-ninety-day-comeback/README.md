@@ -1,6 +1,6 @@
 # The Ninety-Day Comeback
 
-*Everyone shows up once. Who comes back before the quarter ends?*
+*Anyone can show up once*
 
 [Spark · Medium · on DataDriven](https://datadriven.io/problems/the_ninety_day_comeback)
 
